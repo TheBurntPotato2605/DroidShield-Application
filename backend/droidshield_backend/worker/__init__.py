@@ -1,0 +1,1 @@
+"""Static worker implementation source."""
